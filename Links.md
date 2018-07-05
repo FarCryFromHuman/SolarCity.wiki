@@ -2,4 +2,6 @@
 
 The PDF PnP files are checked into the repo for now.
 
+[Solar City Kickstarter Campaign Main Page](https://www.kickstarter.com/projects/1689336268/solar-city-a-solarpunk-game/description)
+
 
